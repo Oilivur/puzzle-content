@@ -144,6 +144,19 @@
       "cut": "classic",
       "cutVersion": 1,
       "rotationQuarterTurns": 0
+    },
+    {
+      "id": "daily-2026-12-03",
+      "title": "Daily",
+      "period": "2026-12-03",
+      "startsOn": "2026-12-03",
+      "endsBefore": "2026-12-04",
+      "image": "images/daily-2026-12-03.jpg",
+      "pieces": 48,
+      "seed": 335933299,
+      "cut": "u-knob",
+      "cutVersion": 1,
+      "rotationQuarterTurns": 0
     }
   ]
 }
