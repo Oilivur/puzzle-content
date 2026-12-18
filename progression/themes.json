@@ -10,5 +10,57 @@
     "themes/ancient/theme.json",
     "themes/oldtown/theme.json",
     "themes/castle/theme.json"
-  ]
+  ],
+  "titles": {
+    "themes/japan/theme.json": {
+      "en": "Japan",
+      "et": "Jaapan",
+      "es": "Japón"
+    },
+    "themes/brazil/theme.json": {
+      "en": "Brazil",
+      "et": "Brasiilia",
+      "es": "Brasil"
+    },
+    "themes/asia/theme.json": {
+      "en": "Asia",
+      "et": "Aasia",
+      "es": "Asia"
+    },
+    "themes/estonia/theme.json": {
+      "en": "Estonia",
+      "et": "Eesti",
+      "es": "Estonia"
+    },
+    "themes/europe/theme.json": {
+      "en": "Europe",
+      "et": "Euroopa",
+      "es": "Europa"
+    },
+    "themes/food/theme.json": {
+      "en": "Food",
+      "et": "Toit",
+      "es": "Comida"
+    },
+    "themes/test/theme.json": {
+      "en": "Test",
+      "et": "Test",
+      "es": "Prueba"
+    },
+    "themes/ancient/theme.json": {
+      "en": "Ancient",
+      "et": "Muistsed ajad",
+      "es": "Antigüedad"
+    },
+    "themes/oldtown/theme.json": {
+      "en": "Old Town",
+      "et": "Vanalinn",
+      "es": "Casco antiguo"
+    },
+    "themes/castle/theme.json": {
+      "en": "Castle",
+      "et": "Loss",
+      "es": "Castillo"
+    }
+  }
 }
